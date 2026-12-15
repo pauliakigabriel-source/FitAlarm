@@ -10,3 +10,5 @@ O GitHub Actions compila automaticamente um APK debug. Abra a aba Actions, selec
 
 
 Build pipeline: GitHub Actions workflow `.github/workflows/build-apk.yml`.
+
+Workflow ajustado para instalar o Android SDK diretamente no runner.
